@@ -1,0 +1,46 @@
+name: qr_nexus
+description: A stylish QR code scanning application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <3.0.0'
+  flutter: ">=2.5.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # QR Code Scanning (Older stable version)
+  mobile_scanner: ^7.1.3  # Older stable version
+  
+  # Permissions
+  permission_handler: ^12.0.1
+  
+  # URL Handling
+  url_launcher: ^6.1.11
+  
+  # UI Components
+  google_fonts: ^6.3.3
+  lottie: ^3.3.2
+  confetti: ^0.8.0
+  share_plus: ^12.0.1
+  flutter_svg: ^2.0.7
+  
+  # State Management
+  get: ^4.6.5
+  
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  characters: ^1.4.0
+  intl: ^0.20.2
+  build_runner: ^2.4.7
+  device_preview: ^1.3.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
